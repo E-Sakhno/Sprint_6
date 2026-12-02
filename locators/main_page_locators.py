@@ -27,7 +27,6 @@ class FAQLocators:
     MKAD_ANSWER = (By.CSS_SELECTOR, "div#accordion__panel-7")
 
 class OrderButtonsLocators:
-    ORDER_HEADER_BUTTON = (By.XPATH, "//div[starts-with(@class,'Header')]/button[text()='Заказать']")
-    ORDER_FINISH_BUTTON = (By.XPATH, "//div[starts-with(@class,'Home_Finish')]/button[text()='Заказать']")
+    ORDER_FINISH_BUTTON = (By.XPATH, ".//div[starts-with(@class,'Home_Finish')]/button[text()='Заказать']")
 
 
