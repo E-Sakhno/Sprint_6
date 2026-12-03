@@ -29,12 +29,6 @@ class BasePage:
     def scroll_home_page(self):
         self.driver.execute_script("window.scrollTo(0, document.body.scrollHeight);")
 
-    def scroll_to_element(self, locator):
-        element = self.wait.until(conditions.visibility_of_element_located(locator))
-        self.driver.execute_script(
-            "arguments[0].scrollIntoView({block: 'center'});", element
-        )
-
     def click_by_javascript(self, locator):
         element = self.wait.until(conditions.element_to_be_clickable(locator))
         self.driver.execute_script("arguments[0].click();", element)
