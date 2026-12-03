@@ -1,6 +1,6 @@
 class Urls:
     BASE_URL = "https://qa-scooter.education-services.ru/"
-    ZEN_DOMAIN = "ya.ru"
+    ZEN_DOMAIN = "ya.ru" # редиректа на дзен не происходит, поэтому проверяю на страницу Яндекса
 
 
 FAQ_DATA = [

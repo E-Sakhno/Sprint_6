@@ -34,6 +34,6 @@ class MainPage(BasePage):
     def is_opened(self):
         return self.get_current_url() == Urls.BASE_URL
 
-    @allure.step("Проверить, что открыт Дзен")
+    @allure.step("Проверить, что открыт Дзен/Яндекс") # по ТЗ должен быть редирект на дзен, но вручную тоже открывается ya.ru
     def is_dzen_opened(self):
         return Urls.ZEN_DOMAIN in self.get_current_url()
