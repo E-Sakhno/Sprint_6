@@ -5,6 +5,8 @@ from data import ORDER_DATA
 from pages.main_page import MainPage
 from pages.order_page import OrderPage
 
+pytestmark = pytest.mark.usefixtures("open_main_page")
+
 
 @allure.feature("Оформление заказа")
 class TestOrder:

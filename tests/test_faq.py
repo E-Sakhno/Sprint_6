@@ -4,6 +4,8 @@ import pytest
 from data import FAQ_DATA
 from pages.main_page import MainPage
 
+pytestmark = pytest.mark.usefixtures("open_main_page")
+
 
 @allure.feature("Вопросы о важном")
 class TestFaq:
